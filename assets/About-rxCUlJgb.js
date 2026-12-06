@@ -1,0 +1,1 @@
+import{o as e}from"./index-D-Ky1MED.js";var t=e();function n(){return(0,t.jsx)(`div`,{children:`About`})}export{n as default};
