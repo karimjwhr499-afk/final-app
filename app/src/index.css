@@ -1,0 +1,35 @@
+@import url("@fontsource/tajawal");
+@import "tailwindcss";
+
+
+:root{
+    --main-color :#CECE2B ;
+    --secondary-color : #3D464D ; 
+}
+
+
+body{
+    font-family: "Tajawal" !important;
+}
+
+li .active {
+    text-shadow: 0 0 5px var(--main-color);
+    text-decoration: underline;
+    animation: link 1s linear infinite alternate;
+
+}
+
+@keyframes link {
+
+    100% {
+         transform: translateY(-3px);
+
+    }
+}
+
+
+#search:focus{
+    outline: 0;
+    border: 2px solid rgb(114, 114, 214);
+    box-shadow: 0 0 3px 1px rgb(114, 114, 214);
+}
