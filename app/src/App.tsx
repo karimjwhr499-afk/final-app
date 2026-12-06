@@ -23,89 +23,94 @@ export default function App() {
     restoreUserData();
   }, []);
 
-  const router = createBrowserRouter([
-    {
-      path: "",
-      element: (
-        <Suspense fallback={<LottieHandel status="main" />}>
-          <Layout />
-        </Suspense>
-      ),
-      children: [
-        {
-          index: true,
-          element: (
-            <Suspense fallback={<LottieHandel status="page" />}>
-              <Home />{" "}
-            </Suspense>
-          ),
-        },
-        {
-          path: "/about",
-          element: (
-            <Suspense fallback={<LottieHandel status="page" />}>
-              {" "}
-              <About />
-            </Suspense>
-          ),
-        },
-        {
-          path: "sign-up",
-          element: (
-            <Suspense fallback={<LottieHandel status="page" />}>
-              <SignUp />
-            </Suspense>
-          ),
-        },
-        {
-          path: "sign-in",
-          element: (
-            <Suspense fallback={<LottieHandel status="page" />}>
-              <SignIn />
-            </Suspense>
-          ),
-        },
-        {
-          path: "wishlist",
-          element: (
-            <Suspense fallback={<LottieHandel status="page" />}>
-              <ProtectedRoute>
-                <WishList />
-              </ProtectedRoute>
-            </Suspense>
-          ),
-        },
-        {
-          path: "cart",
-          element: (
-            <Suspense fallback={<LottieHandel status="page" />}>
-              <ProtectedRoute>
-                <Cart />
-              </ProtectedRoute>
-            </Suspense>
-          ),
-        },
-        {
-          path: "shop",
-          element: (
-            <Suspense fallback={<LottieHandel status="page" />}>
-              <Shop />
-            </Suspense>
-          ),
-        },
-        {
-          path: "/products/:category",
-          element: (
-            <Suspense fallback={<LottieHandel status="page" />}>
-              <ProductsCategory />
-            </Suspense>
-          ),
-        },
-      ],
+  const router = createBrowserRouter(
+    [
+      {
+        path: "",
+        element: (
+          <Suspense fallback={<LottieHandel status="main" />}>
+            <Layout />
+          </Suspense>
+        ),
+        children: [
+          {
+            index: true,
+            element: (
+              <Suspense fallback={<LottieHandel status="page" />}>
+                <Home />{" "}
+              </Suspense>
+            ),
+          },
+          {
+            path: "/about",
+            element: (
+              <Suspense fallback={<LottieHandel status="page" />}>
+                {" "}
+                <About />
+              </Suspense>
+            ),
+          },
+          {
+            path: "sign-up",
+            element: (
+              <Suspense fallback={<LottieHandel status="page" />}>
+                <SignUp />
+              </Suspense>
+            ),
+          },
+          {
+            path: "sign-in",
+            element: (
+              <Suspense fallback={<LottieHandel status="page" />}>
+                <SignIn />
+              </Suspense>
+            ),
+          },
+          {
+            path: "wishlist",
+            element: (
+              <Suspense fallback={<LottieHandel status="page" />}>
+                <ProtectedRoute>
+                  <WishList />
+                </ProtectedRoute>
+              </Suspense>
+            ),
+          },
+          {
+            path: "cart",
+            element: (
+              <Suspense fallback={<LottieHandel status="page" />}>
+                <ProtectedRoute>
+                  <Cart />
+                </ProtectedRoute>
+              </Suspense>
+            ),
+          },
+          {
+            path: "shop",
+            element: (
+              <Suspense fallback={<LottieHandel status="page" />}>
+                <Shop />
+              </Suspense>
+            ),
+          },
+          {
+            path: "/products/:category",
+            element: (
+              <Suspense fallback={<LottieHandel status="page" />}>
+                <ProductsCategory />
+              </Suspense>
+            ),
+          },
+        ],
 
-      errorElement: <LottieHandel status="error" />,
+        errorElement: <LottieHandel status="error" />,
+      },
+    ],
+    {
+      basename: "/final-app/",
     },
-  ]);
+  );
   return (
     <div>
       <RouterProvider router={router} />
