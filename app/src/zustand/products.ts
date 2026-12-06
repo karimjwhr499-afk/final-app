@@ -33,7 +33,7 @@ export type TproductSlice = {
   handelChangeLimit: (limit: number) => void;
 };
 
-const endPoint = "http://localhost:5000/products";
+const endPoint = "https://fakestoreapi.com/products";
 
 
 const useProducts = create<TproductSlice>((set, get) => ({
