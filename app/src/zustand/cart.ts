@@ -12,7 +12,7 @@ type TcartData = {
   _currentUser: () => null | TuserData;
   fetchProduct: () => Promise<void>;
 };
-var cart_id = " ";
+
 const endpoint = "http://localhost:5000/cart";
 const useCart = create<TcartData>((set, get) => ({
   CartData: [],
@@ -22,6 +22,7 @@ const useCart = create<TcartData>((set, get) => ({
     if (user) {
       return user;
     }
+    return null;
   },
 
   AddToCart: async (product) => {
