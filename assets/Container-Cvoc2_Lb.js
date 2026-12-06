@@ -1,0 +1,1 @@
+import{o as e}from"./index-CC9V79nm.js";var t=e();function n({children:e,ClassName:n}){return(0,t.jsx)(`div`,{className:`${n} container mx-auto my-5 px-8 xl:px-20`,children:e})}export{n as t};
